@@ -1,0 +1,8 @@
+model_name: GCN
+dataset_name: ENZYMES
+learning_rate: 0.001
+
+# model info
+model_info:
+  hidden_layer: [128, 64, 32, 16]
+  dropout: 0.1
