@@ -8,9 +8,11 @@ Ce projet se penche sur trois des méthodes les plus prometteuses et influentes 
 - Graph Convolusional Networks (GCN),
 - Simplifying Graph Convolutional Networks (SGC) 
 - Graph Isomorphism Network (GIN)
-  
 
-# Contenu
+## Clone
+Ce git est un clone du projet original que vous trouverez [ici](https://github.com/Highdrien/GNN.git).
+
+## Contenu
 Ce projet contient les dossiers et fichiers suivants :
 
 - `/data` : dossier contenant les données ENZYMES et MUTAG
